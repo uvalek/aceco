@@ -60,6 +60,10 @@
   /* Centrado de contenido editorial (títulos y textos balanceados) */
   .ar-ctr{ text-align:center; }
   .ar-ctr p{ margin-left:auto !important; margin-right:auto !important; }
+
+  /* Rejilla de 2 columnas iguales; cada celda centra su contenido */
+  .ar-grid2{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); align-items:center; }
+  .ar-grid2 > *{ display:flex; flex-direction:column; align-items:center; justify-content:center; }
 </style>
 </head>
 <body>
@@ -135,22 +139,22 @@
       <p style="color:#9A9A9A; font-size:clamp(15px,4vw,18px); margin:0 0 36px; max-width:46ch;">Aquí te pagan bien y no te transan. Así de claro.</p>
 
       <!-- Franja destacada: conexión directa con SIMEC -->
-      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:clamp(24px,5vw,56px); padding:clamp(26px,4vw,38px) 0; border-top:1px solid rgba(255,255,255,.1); border-bottom:1px solid rgba(255,255,255,.1);">
-        <div class="ar-simec-wrap" style="flex:0 0 auto;">
+      <div class="ar-grid2" style="gap:clamp(24px,5vw,56px); padding:clamp(26px,4vw,38px) 0; border-top:1px solid rgba(255,255,255,.1); border-bottom:1px solid rgba(255,255,255,.1);">
+        <div class="ar-simec-wrap">
           <img class="ar-simec-logo" src="assets/simec-ink-white.png" alt="Grupo SIMEC" loading="lazy" style="height:clamp(42px,9vw,62px); width:auto; display:block;">
         </div>
-        <div style="flex:0 1 auto; min-width:min(100%,300px); max-width:560px;">
+        <div>
           <h3 style="font-size:clamp(21px,5vw,28px); font-weight:800; line-height:1.18; margin:0 0 8px;">Pagamos más porque vendemos directo a SIMEC</h3>
           <p style="color:#9A9A9A; font-size:clamp(15px,4vw,17px); line-height:1.55; margin:0; max-width:52ch;">Estamos conectados directo con la acerera, sin intermediarios que se queden con tu dinero. Ese margen se queda contigo.</p>
         </div>
       </div>
 
       <!-- Báscula: imagen + texto lado a lado -->
-      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:clamp(28px,5vw,56px); margin-top:clamp(34px,5vw,48px);">
-        <div style="flex:0 1 340px; display:flex; justify-content:center;">
+      <div class="ar-grid2" style="gap:clamp(28px,5vw,56px); margin-top:clamp(34px,5vw,48px);">
+        <div>
           <img src="assets/bascula-rhino.png" alt="Báscula digital RHINO" loading="lazy" style="width:100%; max-width:340px; height:auto; display:block; filter:drop-shadow(0 22px 44px rgba(0,0,0,.55));">
         </div>
-        <div style="flex:1 1 360px; min-width:min(100%,300px);">
+        <div>
           <h3 style="font-size:clamp(24px,4vw,30px); font-weight:800; margin:0 0 12px;">Báscula digital</h3>
           <p style="color:#B5B5B5; font-size:clamp(16px,2.4vw,19px); line-height:1.6; margin:0; max-width:50ch;">Peso exacto, sin trampas. Pésalo tú mismo y compruébalo en pantalla. Nuestra báscula digital certificada marca al gramo, así que cobras justo por cada kilo que entregas. Nada de "al cálculo": lo ves, lo confirmas y te pagamos por el peso real.</p>
         </div>
