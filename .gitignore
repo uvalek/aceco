@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Dependencias / logs (por si acaso)
+node_modules/
+*.log
+
+# Vercel
+.vercel
