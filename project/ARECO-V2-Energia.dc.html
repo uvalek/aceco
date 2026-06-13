@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; background:#070707; }
+  @keyframes arUp{ from{ opacity:0; transform:translateY(18px); } to{ opacity:1; transform:none; } }
+  @keyframes arFloat{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-7px); } }
+  @keyframes arPulse{ 0%,100%{ box-shadow:0 10px 30px rgba(123,192,67,.45),0 0 0 0 rgba(123,192,67,.45);} 50%{ box-shadow:0 10px 30px rgba(123,192,67,.55),0 0 0 14px rgba(123,192,67,0);} }
+</style>
+</helmet>
+<div id="areco-v1" style="font-family:'Manrope',system-ui,sans-serif; background:#070707; color:#FFFFFF; width:100%; min-height:100%; overflow-x:hidden; position:relative;">
+
+  <!-- ===== HEADER ===== -->
+  <header style="position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px clamp(16px,4vw,40px); background:rgba(7,7,7,.82); backdrop-filter:blur(12px); border-bottom:1px solid rgba(123,192,67,.18);">
+    <img src="assets/logo-areco.png" alt="Recicladora ARECO" style="height:clamp(34px,7vw,52px); width:auto; display:block;">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <a href="{{ tel1 }}" style="display:none; align-items:center; gap:8px; color:#E8E8E8; text-decoration:none; font-weight:700; font-size:15px; padding:10px 14px; border:1px solid rgba(255,255,255,.16); border-radius:12px;" class="ar-tel-desktop">
+        33 2892 6960
+      </a>
+      <a href="{{ wa }}" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:linear-gradient(180deg,#A4D65E,#7BC043); color:#06140A; text-decoration:none; font-weight:800; font-size:clamp(14px,3.6vw,16px); padding:12px 16px; border-radius:12px; box-shadow:0 8px 22px rgba(123,192,67,.35); white-space:nowrap;" style-hover="filter:brightness(1.06);">
+        <span style="display:inline-flex; width:18px; height:18px; align-items:center; justify-content:center; background:#06140A; color:#A4D65E; border-radius:50%; font-size:11px; font-weight:800;">✆</span>
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section style="position:relative; padding:clamp(40px,8vw,84px) clamp(16px,4vw,40px) clamp(90px,15vw,170px); overflow:hidden; background:radial-gradient(135% 100% at 72% -10%, #2a5016 0%, #1b3a0e 30%, #0e2008 52%, #070707 80%);">
+    <div style="position:absolute; top:6%; right:-14%; width:min(72vw,620px); height:min(72vw,620px); background:radial-gradient(circle, rgba(164,214,94,.55), rgba(123,192,67,0) 60%); pointer-events:none; animation:arFloat 7s ease-in-out infinite;"></div>
+    <div style="position:absolute; bottom:4%; left:-10%; width:min(50vw,380px); height:min(50vw,380px); background:radial-gradient(circle, rgba(123,192,67,.3), rgba(123,192,67,0) 65%); pointer-events:none; animation:arFloat 9s ease-in-out infinite reverse;"></div>
+    <div style="position:absolute; top:18%; left:42%; width:18px; height:18px; border-radius:60% 40% 55% 45%/55% 60% 40% 45%; background:#A4D65E; box-shadow:0 0 24px rgba(164,214,94,.8); opacity:.7; animation:arFloat 5s ease-in-out infinite;"></div>
+    <div style="position:absolute; bottom:22%; right:30%; width:12px; height:12px; border-radius:60% 40% 55% 45%/55% 60% 40% 45%; background:#7BC043; box-shadow:0 0 18px rgba(123,192,67,.8); opacity:.6; animation:arFloat 6.5s ease-in-out infinite reverse;"></div>
+
+    <div style="position:relative; max-width:1180px; margin:0 auto; display:flex; flex-wrap:wrap; gap:clamp(28px,5vw,56px); align-items:center;">
+      <div style="flex:1 1 340px; min-width:min(100%,340px); animation:arUp .6s ease-out both;">
+        <div style="display:inline-flex; align-items:center; gap:8px; padding:7px 13px; border:1px solid rgba(123,192,67,.4); border-radius:999px; color:#A4D65E; font-weight:700; font-size:clamp(12px,3vw,13px); letter-spacing:.04em; margin-bottom:20px;">
+          <span style="width:8px; height:8px; border-radius:50%; background:#7BC043; box-shadow:0 0 10px #7BC043;"></span>
+          SAN PEDRO TLACOTEPEC · TLAXCALA
+        </div>
+        <h1 style="font-family:'Anton',sans-serif; font-weight:400; line-height:1.0; letter-spacing:.005em; font-size:clamp(38px,8.5vw,64px); margin:0 0 22px; text-transform:uppercase;">
+          Se compra chatarra <span style="color:#7BC043;">— te pagamos más</span>
+        </h1>
+        <p style="font-size:clamp(16px,4.4vw,21px); line-height:1.5; color:#B8B8B8; margin:0 0 30px; max-width:30ch;">
+          Vendemos directo a la acerera, sin intermediarios. Por eso pagamos mejor.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:14px;">
+          <a href="{{ wa }}" target="_blank" rel="noopener" style="flex:1 1 220px; display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:64px; padding:0 22px; background:linear-gradient(180deg,#A4D65E,#7BC043); color:#06140A; text-decoration:none; font-weight:800; font-size:clamp(17px,4.6vw,20px); border-radius:16px; box-shadow:0 14px 34px rgba(123,192,67,.4);" style-hover="filter:brightness(1.06); transform:translateY(-2px);" style-active="transform:translateY(0);">
+            <span style="display:inline-flex; width:26px; height:26px; align-items:center; justify-content:center; background:#06140A; color:#A4D65E; border-radius:50%; font-size:14px;">✆</span>
+            Pregunta tu precio de hoy
+          </a>
+          <a href="{{ tel1 }}" style="flex:1 1 160px; display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:64px; padding:0 22px; background:transparent; color:#FFFFFF; text-decoration:none; font-weight:800; font-size:clamp(17px,4.6vw,20px); border-radius:16px; border:2px solid rgba(255,255,255,.28);" style-hover="border-color:#7BC043; color:#A4D65E;">
+            ☎ Llamar ahora
+          </a>
+        </div>
+        <p style="margin:18px 0 0; color:#7C7C7C; font-size:14px; font-weight:600;">
+          Pago en efectivo · Báscula digital · Sin mínimo
+        </p>
+      </div>
+
+      <div style="flex:1 1 300px; min-width:min(100%,300px); display:flex; justify-content:center; animation:arUp .7s ease-out .08s both;">
+        <div style="position:relative; width:min(86vw,420px); aspect-ratio:3/4; border-radius:210px / 230px; overflow:hidden; border:1px solid rgba(123,192,67,.35); box-shadow:0 30px 80px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,255,255,.04);">
+          <div style="position:absolute; inset:0; background:repeating-linear-gradient(135deg,#10160f 0 14px,#0c120b 14px 28px);"></div>
+          <div style="position:absolute; inset:0; background:radial-gradient(circle at 70% 20%, rgba(123,192,67,.22), transparent 55%);"></div>
+          <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:24px; text-align:center;">
+            <span style="font-family:'Anton',sans-serif; font-size:clamp(46px,16vw,96px); color:rgba(123,192,67,.5); line-height:1;">FE</span>
+            <span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; color:#8aa37a; letter-spacing:.05em;">[ FOTO: patio de chatarra / fierro ]</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none" style="position:absolute; left:0; right:0; bottom:-1px; width:100%; height:clamp(50px,9vw,110px); display:block;"><path d="M0,40 C320,120 560,0 760,44 C980,92 1180,118 1440,56 L1440,120 L0,120 Z" fill="#0b0f0a"></path></svg>
+  </section>
+
+  <!-- ===== POR QUÉ VENDER CON NOSOTROS ===== -->
+  <section style="padding:clamp(20px,4vw,40px) clamp(16px,4vw,40px) clamp(40px,7vw,80px); background:#0b0f0a; border-bottom:1px solid rgba(123,192,67,.12);">
+    <div style="max-width:1180px; margin:0 auto;">
+      <h2 style="font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(28px,7vw,48px); line-height:1; margin:0 0 8px;">¿Por qué vender con nosotros?</h2>
+      <p style="color:#9A9A9A; font-size:clamp(15px,4vw,18px); margin:0 0 34px; max-width:46ch;">Aquí te pagan bien y no te transan. Así de claro.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:16px;">
+        <div style="flex:1 1 230px; background:linear-gradient(165deg,#16210f,#0d1409); border:1px solid rgba(123,192,67,.16); border-radius:28px; padding:28px; box-shadow:0 16px 40px rgba(0,0,0,.3);">
+          <div style="width:54px; height:54px; border-radius:14px; background:rgba(123,192,67,.14); border:1px solid rgba(123,192,67,.4); display:flex; align-items:center; justify-content:center; font-family:'Anton',sans-serif; font-size:24px; color:#A4D65E; margin-bottom:16px;">↑</div>
+          <h3 style="font-size:20px; font-weight:800; margin:0 0 8px;">Pagamos más</h3>
+          <p style="color:#9A9A9A; font-size:15px; line-height:1.5; margin:0;">Conectados directo con la acerera, sin intermediarios que se queden con tu dinero.</p>
+        </div>
+        <div style="flex:1 1 230px; background:linear-gradient(165deg,#16210f,#0d1409); border:1px solid rgba(123,192,67,.16); border-radius:28px; padding:28px; box-shadow:0 16px 40px rgba(0,0,0,.3);">
+          <div style="width:54px; height:54px; border-radius:14px; background:rgba(123,192,67,.14); border:1px solid rgba(123,192,67,.4); display:flex; align-items:center; justify-content:center; font-family:'Anton',sans-serif; font-size:18px; color:#A4D65E; margin-bottom:16px;">kg</div>
+          <h3 style="font-size:20px; font-weight:800; margin:0 0 8px;">Báscula digital</h3>
+          <p style="color:#9A9A9A; font-size:15px; line-height:1.5; margin:0;">Peso exacto, sin trampas. Pésalo tú mismo y compruébalo.</p>
+        </div>
+        <div style="flex:1 1 230px; background:linear-gradient(165deg,#16210f,#0d1409); border:1px solid rgba(123,192,67,.16); border-radius:28px; padding:28px; box-shadow:0 16px 40px rgba(0,0,0,.3);">
+          <div style="width:54px; height:54px; border-radius:14px; background:rgba(123,192,67,.14); border:1px solid rgba(123,192,67,.4); display:flex; align-items:center; justify-content:center; font-family:'Anton',sans-serif; font-size:24px; color:#A4D65E; margin-bottom:16px;">$</div>
+          <h3 style="font-size:20px; font-weight:800; margin:0 0 8px;">Pago en efectivo al momento</h3>
+          <p style="color:#9A9A9A; font-size:15px; line-height:1.5; margin:0;">Llegas, pesas y cobras. En el momento, sin vueltas ni esperas.</p>
+        </div>
+        <div style="flex:1 1 230px; background:linear-gradient(165deg,#16210f,#0d1409); border:1px solid rgba(123,192,67,.16); border-radius:28px; padding:28px; box-shadow:0 16px 40px rgba(0,0,0,.3);">
+          <div style="width:54px; height:54px; border-radius:14px; background:rgba(123,192,67,.14); border:1px solid rgba(123,192,67,.4); display:flex; align-items:center; justify-content:center; font-family:'Anton',sans-serif; font-size:24px; color:#A4D65E; margin-bottom:16px;">∞</div>
+          <h3 style="font-size:20px; font-weight:800; margin:0 0 8px;">Chico o grande</h3>
+          <p style="color:#9A9A9A; font-size:15px; line-height:1.5; margin:0;">Te compramos desde poquito hasta toneladas. Sin mínimo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUÉ COMPRAMOS ===== -->
+  <section style="padding:clamp(40px,7vw,80px) clamp(16px,4vw,40px);">
+    <div style="max-width:1180px; margin:0 auto;">
+      <h2 style="font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(28px,7vw,48px); line-height:1; margin:0 0 34px;">¿Qué compramos?</h2>
+      <div style="display:flex; flex-wrap:wrap; gap:16px;">
+        <div style="flex:2 1 360px; min-width:min(100%,320px); position:relative; border-radius:34px; overflow:hidden; min-height:300px; border:1px solid rgba(123,192,67,.3); display:flex; align-items:flex-end;">
+          <div style="position:absolute; inset:0; background:repeating-linear-gradient(135deg,#11170f 0 16px,#0c120b 16px 32px);"></div>
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(7,7,7,0) 30%, rgba(7,7,7,.88));"></div>
+          <div style="position:absolute; top:18px; left:18px; font-family:ui-monospace,monospace; font-size:11px; color:#8aa37a;">[ FOTO: montaña de fierro ]</div>
+          <div style="position:relative; padding:28px;">
+            <span style="display:inline-block; background:#7BC043; color:#06140A; font-weight:800; font-size:12px; padding:5px 11px; border-radius:999px; margin-bottom:12px; letter-spacing:.04em;">LO QUE MÁS COMPRAMOS</span>
+            <h3 style="font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(30px,8vw,52px); line-height:.95; margin:0 0 8px;">Chatarra, fierro<br>y metal</h3>
+            <p style="color:#C7C7C7; font-size:16px; margin:0; max-width:34ch;">Todo tipo de metal: fierro, lámina, varilla, estructura, rejas, lo que tengas.</p>
+          </div>
+        </div>
+        <div style="flex:1 1 240px; min-width:min(100%,240px); display:flex; flex-direction:column; gap:16px;">
+          <div style="flex:1; position:relative; border-radius:24px; overflow:hidden; min-height:140px; border:1px solid rgba(255,255,255,.08); display:flex; align-items:flex-end;">
+            <div style="position:absolute; inset:0; background:repeating-linear-gradient(135deg,#13130f 0 16px,#0e0e0b 16px 32px);"></div>
+            <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(7,7,7,0) 35%, rgba(7,7,7,.9));"></div>
+            <div style="position:relative; padding:20px;">
+              <h3 style="font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(22px,5vw,30px); line-height:1; margin:0 0 4px;">Carros viejos<br>y chocados</h3>
+              <p style="color:#9A9A9A; font-size:14px; margin:0;">Te los compramos completos.</p>
+            </div>
+          </div>
+          <div style="background:#0e120b; border:1px solid rgba(255,255,255,.07); border-radius:24px; padding:20px;">
+            <h3 style="font-size:18px; font-weight:800; margin:0 0 4px; color:#D8D8D8;">También aluminio</h3>
+            <p style="color:#8A8A8A; font-size:14px; margin:0;">Cobre, bronce y otros metales no ferrosos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CÓMO FUNCIONA ===== -->
+  <section style="padding:clamp(40px,7vw,80px) clamp(16px,4vw,40px); background:#0b0f0a; border-top:1px solid rgba(123,192,67,.12);">
+    <div style="max-width:1180px; margin:0 auto;">
+      <h2 style="font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(28px,7vw,48px); line-height:1; margin:0 0 34px;">¿Cómo funciona?</h2>
+      <div style="display:flex; flex-wrap:wrap; gap:16px;">
+        <div style="flex:1 1 230px; background:linear-gradient(165deg,#16210f,#0d1409); border:1px solid rgba(123,192,67,.16); border-radius:28px; padding:26px;">
+          <div style="font-family:'Anton',sans-serif; font-size:48px; color:#7BC043; line-height:1; margin-bottom:8px;">1</div>
+          <p style="font-size:16px; font-weight:600; line-height:1.4; margin:0;">Pregunta tu precio del día por WhatsApp.</p>
+        </div>
+        <div style="flex:1 1 230px; background:linear-gradient(165deg,#16210f,#0d1409); border:1px solid rgba(123,192,67,.16); border-radius:28px; padding:26px;">
+          <div style="font-family:'Anton',sans-serif; font-size:48px; color:#7BC043; line-height:1; margin-bottom:8px;">2</div>
+          <p style="font-size:16px; font-weight:600; line-height:1.4; margin:0;">Tráela tú o nosotros vamos por ella.</p>
+        </div>
+        <div style="flex:1 1 230px; background:linear-gradient(165deg,#16210f,#0d1409); border:1px solid rgba(123,192,67,.16); border-radius:28px; padding:26px;">
+          <div style="font-family:'Anton',sans-serif; font-size:48px; color:#7BC043; line-height:1; margin-bottom:8px;">3</div>
+          <p style="font-size:16px; font-weight:600; line-height:1.4; margin:0;">Pesamos en báscula digital frente a ti.</p>
+        </div>
+        <div style="flex:1 1 230px; background:linear-gradient(165deg,#16210f,#0d1409); border:1px solid rgba(123,192,67,.16); border-radius:28px; padding:26px;">
+          <div style="font-family:'Anton',sans-serif; font-size:48px; color:#7BC043; line-height:1; margin-bottom:8px;">4</div>
+          <p style="font-size:16px; font-weight:600; line-height:1.4; margin:0;">Te pagamos en efectivo al momento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECOLECCIÓN A DOMICILIO ===== -->
+  <section style="padding:clamp(16px,4vw,40px);">
+    <div style="max-width:1180px; margin:0 auto; position:relative; border-radius:28px; overflow:hidden; background:linear-gradient(120deg,#1f3312,#0e1a07); border:1px solid rgba(123,192,67,.35); padding:clamp(30px,6vw,56px);">
+      <div style="position:absolute; top:-30%; right:-10%; width:min(60vw,420px); height:min(60vw,420px); background:radial-gradient(circle, rgba(123,192,67,.32), transparent 62%); pointer-events:none;"></div>
+      <div style="position:relative; display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:space-between;">
+        <div style="flex:1 1 320px;">
+          <h2 style="font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(26px,6.5vw,44px); line-height:1; margin:0 0 10px;">¿Tienes mucha chatarra?<br><span style="color:#A4D65E;">Nosotros vamos por ella.</span></h2>
+          <p style="color:#CFE0BD; font-size:clamp(15px,4vw,18px); margin:0; max-width:42ch;">Mándanos un mensaje, nos dices dónde estás y pasamos a recogerla.</p>
+        </div>
+        <a href="{{ wa }}" target="_blank" rel="noopener" style="flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:64px; padding:0 30px; background:#FFFFFF; color:#06140A; text-decoration:none; font-weight:800; font-size:clamp(17px,4.4vw,20px); border-radius:16px; box-shadow:0 14px 34px rgba(0,0,0,.4);" style-hover="transform:translateY(-2px);">
+          <span style="display:inline-flex; width:26px; height:26px; align-items:center; justify-content:center; background:#7BC043; color:#06140A; border-radius:50%;">✆</span>
+          Pedir recolección
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS EXTRA ===== -->
+  <section style="padding:clamp(30px,5vw,56px) clamp(16px,4vw,40px);">
+    <div style="max-width:1180px; margin:0 auto;">
+      <p style="color:#6f6f6f; font-size:13px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin:0 0 14px;">También hacemos</p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <span style="padding:12px 18px; border:1px solid rgba(255,255,255,.12); border-radius:999px; color:#C7C7C7; font-weight:600; font-size:15px;">Talleres de herrería</span>
+        <span style="padding:12px 18px; border:1px solid rgba(255,255,255,.12); border-radius:999px; color:#C7C7C7; font-weight:600; font-size:15px;">Balconería</span>
+        <span style="padding:12px 18px; border:1px solid rgba(255,255,255,.12); border-radius:999px; color:#C7C7C7; font-weight:600; font-size:15px;">Trabajos en aluminio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== UBICACIÓN Y HORARIO ===== -->
+  <section style="padding:clamp(40px,7vw,80px) clamp(16px,4vw,40px); background:#0b0f0a; border-top:1px solid rgba(123,192,67,.12);">
+    <div style="max-width:1180px; margin:0 auto; display:flex; flex-wrap:wrap; gap:24px;">
+      <div style="flex:1 1 300px;">
+        <h2 style="font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(28px,7vw,48px); line-height:1; margin:0 0 24px;">Dónde estamos</h2>
+        <div style="display:flex; gap:14px; margin-bottom:20px;">
+          <div style="flex:0 0 auto; width:44px; height:44px; border-radius:12px; background:rgba(123,192,67,.14); border:1px solid rgba(123,192,67,.4); display:flex; align-items:center; justify-content:center; color:#A4D65E; font-size:20px;">⚲</div>
+          <div>
+            <div style="font-weight:800; font-size:17px; margin-bottom:2px;">Dirección</div>
+            <div style="color:#9A9A9A; font-size:16px; line-height:1.5;">Av. 16 de Septiembre #20,<br>San Pedro Tlacotepec, Tlaxcala.</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:14px; margin-bottom:20px;">
+          <div style="flex:0 0 auto; width:44px; height:44px; border-radius:12px; background:rgba(123,192,67,.14); border:1px solid rgba(123,192,67,.4); display:flex; align-items:center; justify-content:center; color:#A4D65E; font-size:20px;">◷</div>
+          <div>
+            <div style="font-weight:800; font-size:17px; margin-bottom:2px;">Horario</div>
+            <div style="color:#9A9A9A; font-size:16px; line-height:1.5;">Lunes a Viernes · 8:30 am – 6:00 pm<br>Sábado · 8:00 am – 3:00 pm</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:14px; margin-bottom:26px;">
+          <div style="flex:0 0 auto; width:44px; height:44px; border-radius:12px; background:rgba(123,192,67,.14); border:1px solid rgba(123,192,67,.4); display:flex; align-items:center; justify-content:center; color:#A4D65E; font-size:20px;">☎</div>
+          <div>
+            <div style="font-weight:800; font-size:17px; margin-bottom:2px;">Teléfonos</div>
+            <a href="{{ tel1 }}" style="display:block; color:#9A9A9A; font-size:16px; text-decoration:none; line-height:1.6;" style-hover="color:#A4D65E;">33 2892 6960</a>
+            <a href="{{ tel2 }}" style="display:block; color:#9A9A9A; font-size:16px; text-decoration:none; line-height:1.6;" style-hover="color:#A4D65E;">241 239 0763</a>
+          </div>
+        </div>
+        <a href="{{ wa }}" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:60px; padding:0 26px; background:linear-gradient(180deg,#A4D65E,#7BC043); color:#06140A; text-decoration:none; font-weight:800; font-size:18px; border-radius:16px; box-shadow:0 12px 30px rgba(123,192,67,.35);" style-hover="filter:brightness(1.06);">
+          <span style="display:inline-flex; width:24px; height:24px; align-items:center; justify-content:center; background:#06140A; color:#A4D65E; border-radius:50%; font-size:13px;">✆</span>
+          Escríbenos por WhatsApp
+        </a>
+      </div>
+      <div style="flex:1 1 320px; min-width:min(100%,300px); border-radius:24px; overflow:hidden; border:1px solid rgba(255,255,255,.1); min-height:340px; background:#10140d;">
+        <iframe title="Mapa Recicladora ARECO" src="https://www.google.com/maps?q=Av.%2016%20de%20Septiembre%2020%2C%20San%20Pedro%20Tlacotepec%2C%20Tlaxcala&output=embed" style="width:100%; height:100%; min-height:340px; border:0; display:block; filter:grayscale(.25) contrast(1.05);" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer style="padding:clamp(36px,6vw,64px) clamp(16px,4vw,40px) clamp(96px,16vw,120px); border-top:1px solid rgba(123,192,67,.18);">
+    <div style="max-width:1180px; margin:0 auto; display:flex; flex-wrap:wrap; gap:28px; align-items:flex-start; justify-content:space-between;">
+      <div style="flex:1 1 260px;">
+        <img src="assets/logo-areco.png" alt="Recicladora ARECO" style="height:48px; width:auto; display:block; margin-bottom:16px;">
+        <p style="color:#9A9A9A; font-size:15px; line-height:1.6; margin:0 0 6px;">Av. 16 de Septiembre #20,<br>San Pedro Tlacotepec, Tlaxcala.</p>
+        <a href="mailto:ventas.arecorec@hotmail.com" style="color:#A4D65E; font-size:15px; text-decoration:none; font-weight:600;">ventas.arecorec@hotmail.com</a>
+      </div>
+      <div style="flex:0 1 auto;">
+        <div style="color:#6f6f6f; font-size:13px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; margin-bottom:10px;">Llámanos</div>
+        <a href="{{ tel1 }}" style="display:block; color:#FFFFFF; font-size:20px; font-weight:800; text-decoration:none; margin-bottom:4px;" style-hover="color:#A4D65E;">33 2892 6960</a>
+        <a href="{{ tel2 }}" style="display:block; color:#FFFFFF; font-size:20px; font-weight:800; text-decoration:none; margin-bottom:18px;" style-hover="color:#A4D65E;">241 239 0763</a>
+        <a href="{{ wa }}" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:10px; padding:12px 20px; background:linear-gradient(180deg,#A4D65E,#7BC043); color:#06140A; text-decoration:none; font-weight:800; font-size:16px; border-radius:14px;">
+          <span style="display:inline-flex; width:22px; height:22px; align-items:center; justify-content:center; background:#06140A; color:#A4D65E; border-radius:50%; font-size:12px;">✆</span>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+    <div style="max-width:1180px; margin:34px auto 0; padding-top:20px; border-top:1px solid rgba(255,255,255,.07); color:#5f5f5f; font-size:13px;">© 2026 Recicladora ARECO. Te pagamos más, sin transas.</div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a href="{{ wa }}" target="_blank" rel="noopener" aria-label="WhatsApp" style="position:fixed; right:clamp(14px,4vw,28px); bottom:clamp(14px,4vw,28px); z-index:90; display:inline-flex; align-items:center; gap:10px; padding:14px 18px; background:linear-gradient(180deg,#A4D65E,#7BC043); color:#06140A; text-decoration:none; font-weight:800; font-size:16px; border-radius:999px; animation:arPulse 2.6s ease-in-out infinite;" style-hover="filter:brightness(1.07);">
+    <span style="display:inline-flex; width:26px; height:26px; align-items:center; justify-content:center; background:#06140A; color:#A4D65E; border-radius:50%; font-size:14px;">✆</span>
+    <span class="ar-fab-label">Escríbenos</span>
+  </a>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    const num1 = '523328926960';
+    const msg = encodeURIComponent('Hola \uD83D\uDC4B quiero saber el precio de hoy de la chatarra');
+    return {
+      wa: 'https://wa.me/' + num1 + '?text=' + msg,
+      tel1: 'tel:+523328926960',
+      tel2: 'tel:+522412390763'
+    };
+  }
+}
+</script>
+</body>
+</html>
