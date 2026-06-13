@@ -50,6 +50,12 @@
   .ar-hero-tel:hover{ border-color:#7BC043; color:#A4D65E; }
   .ar-lift:hover{ transform:translateY(-2px); }
   .ar-link:hover{ color:#A4D65E; }
+
+  /* Solo móvil: logo SIMEC más grande y centrado (escritorio sin cambios) */
+  @media (max-width:600px){
+    .ar-simec-wrap{ flex-basis:100% !important; display:flex; justify-content:center; }
+    .ar-simec-logo{ height:80px !important; }
+  }
 </style>
 </head>
 <body>
@@ -126,8 +132,8 @@
 
       <!-- Franja destacada: conexión directa con SIMEC -->
       <div style="display:flex; flex-wrap:wrap; align-items:center; gap:clamp(24px,5vw,56px); padding:clamp(26px,4vw,38px) 0; border-top:1px solid rgba(255,255,255,.1); border-bottom:1px solid rgba(255,255,255,.1);">
-        <div style="flex:0 0 auto;">
-          <img src="assets/simec-ink-white.png" alt="Grupo SIMEC" loading="lazy" style="height:clamp(42px,9vw,62px); width:auto; display:block;">
+        <div class="ar-simec-wrap" style="flex:0 0 auto;">
+          <img class="ar-simec-logo" src="assets/simec-ink-white.png" alt="Grupo SIMEC" loading="lazy" style="height:clamp(42px,9vw,62px); width:auto; display:block;">
         </div>
         <div style="flex:1 1 300px; min-width:260px;">
           <h3 style="font-size:clamp(21px,5vw,28px); font-weight:800; line-height:1.18; margin:0 0 8px;">Pagamos más porque vendemos directo a SIMEC</h3>
